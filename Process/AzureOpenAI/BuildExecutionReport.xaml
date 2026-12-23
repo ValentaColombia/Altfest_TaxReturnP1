@@ -1,0 +1,63 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="BuildExecutionReport" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_dtResult1" Type="InArgument(sd:DataTable)" />
+    <x:Property Name="in_dtResult2" Type="InArgument(sd:DataTable)" />
+    <x:Property Name="in_NoMatchReason1" Type="InArgument(x:String)" />
+    <x:Property Name="in_NoMatchReason2" Type="InArgument(x:String)" />
+    <x:Property Name="out_dtReport" Type="OutArgument(sd:DataTable)" />
+    <x:Property Name="out_HasReview" Type="OutArgument(x:Boolean)" />
+    <x:Property Name="out_ReviewCount" Type="OutArgument(x:Int32)" />
+    <x:Property Name="out_NoMatchCount" Type="OutArgument(x:Int32)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>BuildExecutionReport_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Build Execution Report" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InvokeCode ContinueOnError="{x:Null}" Code="' =====================================================================&#xA;'  BUILD EXECUTION REPORT&#xA;'  Combines REVIEW and NO MATCH rows from both MatchNames results into one&#xA;'  report for a non-technical reader. Removes duplicates (the same REVIEW pair&#xA;'  found in both directions, or a household with several rows).&#xA;'  Compatible with Option Strict On. No extra Imports required.&#xA;'&#xA;'  ARGUMENTS (Invoke Code -&gt; Edit Arguments):&#xA;'    in_dtResult1         In   DataTable  out_dtResult of step 1 (e.g. Tracker -&gt; Practifi)&#xA;'    in_dtResult2         In   DataTable  out_dtResult of step 2 (e.g. Practifi -&gt; Tracker); Nothing if not used&#xA;'    in_NoMatchReason1    In   String     e.g. &quot;Tax planning date in tracker, but no 2025 tax return found in Practifi&quot;&#xA;'    in_NoMatchReason2    In   String     e.g. &quot;2025 tax return in Practifi, but client not found in the tracker&quot;&#xA;'    out_dtReport         Out  DataTable&#xA;'    out_HasReview        Out  Boolean    True if at least one possible match needs validation&#xA;'    out_ReviewCount      Out  Int32&#xA;'    out_NoMatchCount     Out  Int32&#xA;'&#xA;'  out_dtReport columns:&#xA;'    Status (String: Review / No Match), Name (String), Possible Match (String),&#xA;'    Score (String, &quot;&quot; for No Match), Reason (String)&#xA;' =====================================================================&#xA;&#xA;out_dtReport = New System.Data.DataTable(&quot;ExecutionReport&quot;)&#xA;out_dtReport.Columns.Add(&quot;Status&quot;, GetType(String))&#xA;out_dtReport.Columns.Add(&quot;Name&quot;, GetType(String))&#xA;out_dtReport.Columns.Add(&quot;Possible Match&quot;, GetType(String))&#xA;out_dtReport.Columns.Add(&quot;Score&quot;, GetType(String))&#xA;out_dtReport.Columns.Add(&quot;Reason&quot;, GetType(String))&#xA;out_ReviewCount = 0&#xA;out_NoMatchCount = 0&#xA;&#xA;Dim seen As New System.Collections.Generic.HashSet(Of String)(System.StringComparer.OrdinalIgnoreCase)&#xA;&#xA;Dim textValue As System.Func(Of Object, String) = Function(o As Object) As String&#xA;    If o Is Nothing OrElse System.Convert.IsDBNull(o) Then Return &quot;&quot;&#xA;    Return o.ToString().Trim()&#xA;End Function&#xA;&#xA;' REVIEW key ignores direction: &quot;A|B&quot; and &quot;B|A&quot; are the same pair&#xA;Dim pairKey As System.Func(Of String, String, String) = Function(a As String, b As String) As String&#xA;    If System.String.Compare(a, b, System.StringComparison.OrdinalIgnoreCase) &lt;= 0 Then Return &quot;R|&quot; &amp; a &amp; &quot;|&quot; &amp; b&#xA;    Return &quot;R|&quot; &amp; b &amp; &quot;|&quot; &amp; a&#xA;End Function&#xA;&#xA;Dim results As System.Data.DataTable() = {in_dtResult1, in_dtResult2}&#xA;Dim noMatchReasons As String() = {in_NoMatchReason1, in_NoMatchReason2}&#xA;&#xA;For i As Integer = 0 To 1&#xA;    Dim dt As System.Data.DataTable = results(i)&#xA;    If dt Is Nothing Then Continue For&#xA;    For Each row As System.Data.DataRow In dt.Rows&#xA;        Dim status As String = textValue(row(&quot;Status&quot;))&#xA;        Dim name1 As String = textValue(row(&quot;List1_Name&quot;))&#xA;        Dim name2 As String = textValue(row(&quot;List2_Name&quot;))&#xA;        If status = &quot;REVIEW&quot; Then&#xA;            If Not seen.Add(pairKey(name1, name2)) Then Continue For&#xA;            Dim score As Double = System.Convert.ToDouble(row(&quot;Score&quot;))&#xA;            out_dtReport.Rows.Add(&quot;Review&quot;, name1, name2, score.ToString(&quot;0.00&quot;, System.Globalization.CultureInfo.InvariantCulture),&#xA;                                  &quot;Possible match: the names are similar but not identical. Please confirm they are the same client.&quot;)&#xA;            out_ReviewCount += 1&#xA;        ElseIf status = &quot;NO MATCH&quot; Then&#xA;            If Not seen.Add(&quot;N&quot; &amp; i.ToString() &amp; &quot;|&quot; &amp; name1) Then Continue For&#xA;            out_dtReport.Rows.Add(&quot;No Match&quot;, name1, &quot;&quot;, &quot;&quot;, noMatchReasons(i))&#xA;            out_NoMatchCount += 1&#xA;        End If&#xA;    Next&#xA;Next&#xA;&#xA;out_HasReview = (out_ReviewCount &gt; 0)&#xA;" DisplayName="Build Execution Report" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+      <ui:InvokeCode.Arguments>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtResult1">[in_dtResult1]</InArgument>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtResult2">[in_dtResult2]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_NoMatchReason1">[in_NoMatchReason1]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_NoMatchReason2">[in_NoMatchReason2]</InArgument>
+        <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dtReport">[out_dtReport]</OutArgument>
+        <OutArgument x:TypeArguments="x:Boolean" x:Key="out_HasReview">[out_HasReview]</OutArgument>
+        <OutArgument x:TypeArguments="x:Int32" x:Key="out_ReviewCount">[out_ReviewCount]</OutArgument>
+        <OutArgument x:TypeArguments="x:Int32" x:Key="out_NoMatchCount">[out_NoMatchCount]</OutArgument>
+      </ui:InvokeCode.Arguments>
+    </ui:InvokeCode>
+  </Sequence>
+</Activity>
