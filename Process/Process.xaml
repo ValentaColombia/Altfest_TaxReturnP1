@@ -66,28 +66,51 @@
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
     <scg:List x:TypeArguments="AssemblyReference" Capacity="80">
+      <AssemblyReference>ExtendedExtractionRe.1Hlfw30eSiN1eLbILaNL6W1</AssemblyReference>
       <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
       <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
       <AssemblyReference>mscorlib</AssemblyReference>
       <AssemblyReference>PresentationCore</AssemblyReference>
       <AssemblyReference>PresentationFramework</AssemblyReference>
       <AssemblyReference>System</AssemblyReference>
       <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
       <AssemblyReference>System.ComponentModel</AssemblyReference>
       <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
       <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
       <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
       <AssemblyReference>System.Console</AssemblyReference>
       <AssemblyReference>System.Core</AssemblyReference>
       <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
       <AssemblyReference>System.Drawing</AssemblyReference>
       <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
       <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
       <AssemblyReference>System.ObjectModel</AssemblyReference>
       <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
       <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
       <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
       <AssemblyReference>System.Security.Permissions</AssemblyReference>
       <AssemblyReference>System.ServiceModel</AssemblyReference>
       <AssemblyReference>System.ValueTuple</AssemblyReference>
@@ -96,47 +119,25 @@
       <AssemblyReference>System.Xml</AssemblyReference>
       <AssemblyReference>System.Xml.Linq</AssemblyReference>
       <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
       <AssemblyReference>UiPath.OCR.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
       <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
       <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
-      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
-      <AssemblyReference>System.Memory.Data</AssemblyReference>
-      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
-      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
-      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
-      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
-      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
-      <AssemblyReference>System.Linq.Async</AssemblyReference>
-      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
-      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
-      <AssemblyReference>System.Data.Common</AssemblyReference>
-      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
-      <AssemblyReference>System.Private.Xml</AssemblyReference>
-      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
-      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
-      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
-      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
-      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
-      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.Platform</AssemblyReference>
-      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
-      <AssemblyReference>System.CodeDom</AssemblyReference>
-      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
-      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
-      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
-      <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
-      <AssemblyReference>ExtendedExtractionRe.1Hlfw30eSiN1eLbILaNL6W1</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " DisplayName="Process" sap:VirtualizedContainerService.HintSize="1421,4224" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " DisplayName="Process" sap:VirtualizedContainerService.HintSize="1276,4949" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Name="dt_OutputData" />
       <Variable x:TypeArguments="sd:DataTable" Name="dt_FinalOutputData" />
@@ -144,6 +145,12 @@
       <Variable x:TypeArguments="sd:DataTable" Name="dt_NotFound" />
       <Variable x:TypeArguments="scg:List(x:String)" Name="DuplicateNames" />
       <Variable x:TypeArguments="sd:DataTable" Name="dt_PreviousData" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_ResultFirstPart" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_ResultSecondPart" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_Report" />
+      <Variable x:TypeArguments="x:Boolean" Name="hasReview" />
+      <Variable x:TypeArguments="x:Int32" Name="reviewCount" />
+      <Variable x:TypeArguments="x:Int32" Name="noMatchCount" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -191,6 +198,7 @@
         <InArgument x:TypeArguments="x:String" x:Key="in_OutputFileSheet">[in_Config("OutputTemplateSheet").ToString.Trim]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_OrchestratorQueueFolder">[in_Config("OrchestratorQueueFolder").ToString.Trim]</InArgument>
         <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+        <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_ResultFirstPart">[dt_ResultFirstPart]</OutArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
     <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Excel_MarkMatches - Invoke Workflow File (Process\Excel\Excel_MarkMatches.xaml)" sap:VirtualizedContainerService.HintSize="575,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_12" UnSafe="False" WorkflowFileName="Process\Excel\Excel_MarkMatches.xaml">
@@ -203,8 +211,22 @@
         <InArgument x:TypeArguments="x:String" x:Key="in_OrchestratorQueueFolder">[in_Config("OrchestratorQueueFolder").ToString.Trim]</InArgument>
         <InArgument x:TypeArguments="x:String" x:Key="in_MasterFileUrl">[in_Config("Altfest_ClientEngagementTrackerUrl").ToString.Trim]</InArgument>
         <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+        <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dt_ResultSecondPart">[dt_ResultSecondPart]</OutArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="BuildExecutionReport - Invoke Workflow File (Process\AzureOpenAI\BuildExecutionReport.xaml)" sap:VirtualizedContainerService.HintSize="575,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_14" UnSafe="False" WorkflowFileName="Process\AzureOpenAI\BuildExecutionReport.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtResult1">[dt_ResultFirstPart]</InArgument>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtResult2">[dt_ResultSecondPart]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_NoMatchReason1">Tax planning date in tracker, but no 2025 tax return found in Practifi</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_NoMatchReason2">2025 tax return in Practifi, but client not found in the tracker</InArgument>
+        <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dtReport">[dt_Report]</OutArgument>
+        <OutArgument x:TypeArguments="x:Boolean" x:Key="out_HasReview">[hasReview]</OutArgument>
+        <OutArgument x:TypeArguments="x:Int32" x:Key="out_ReviewCount">[reviewCount]</OutArgument>
+        <OutArgument x:TypeArguments="x:Int32" x:Key="out_NoMatchCount">[noMatchCount]</OutArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:WriteRange WorkbookPathResource="{x:Null}" AddHeaders="False" DataTable="[dt_Report]" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="575,148" sap2010:WorkflowViewState.IdRef="WriteRange_1" SheetName="Execution Report" StartingCell="A2" WorkbookPath="[in_Config(&quot;ExcecutionReportPath&quot;).ToString]" />
     <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="575,57" sap2010:WorkflowViewState.IdRef="CommentOut_7">
       <ui:CommentOut.Body>
         <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_11">
@@ -380,7 +402,7 @@ ToList()]</InArgument>
     "Entity Owner: Full Name",
     "TR Uploaded to FPAlpha",
 	Today.Year.ToString + " Tax Planning Recommendations Provided to Client",
-	"New tax returns"
+	"New tax returns received"
 	)]</InArgument>
       </Assign.Value>
     </Assign>
@@ -425,7 +447,7 @@ ToList()]</InArgument>
                     <ueab:SortX DisplayName="Sort Range" HasHeaders="True" sap:VirtualizedContainerService.HintSize="439,317" sap2010:WorkflowViewState.IdRef="SortX_1" Range="[Excel.Sheet(&quot;Sheet1&quot;)]">
                       <ueab:SortX.Body>
                         <ActivityAction>
-                          <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,239" sap2010:WorkflowViewState.IdRef="Sequence_10">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -470,7 +492,18 @@ ToList()]</InArgument>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ueab:ExcelProcessScopeX>
-    <Assign sap:VirtualizedContainerService.HintSize="575,109" sap2010:WorkflowViewState.IdRef="Assign_1">
+    <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim excelApp As New Microsoft.Office.Interop.Excel.Application()&#xA;excelApp.Visible = False&#xA;excelApp.DisplayAlerts = False&#xA;excelApp.ScreenUpdating = False&#xA;&#xA;Dim workbook As Microsoft.Office.Interop.Excel.Workbook = excelApp.Workbooks.Open(in_ExcelPath)&#xA;Dim sheetToHide As Microsoft.Office.Interop.Excel.Worksheet = CType(workbook.Sheets(in_SheetToHide), Microsoft.Office.Interop.Excel.Worksheet)&#xA;&#xA;sheetToHide.Visible = Microsoft.Office.Interop.Excel.XlSheetVisibility.xlSheetHidden&#xA;&#xA;workbook.Save()&#xA;workbook.Close(False)&#xA;excelApp.ScreenUpdating = True&#xA;excelApp.Quit()&#xA;&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(sheetToHide)&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(workbook)&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(excelApp)&#xA;GC.Collect()&#xA;GC.WaitForPendingFinalizers()&#xA;&#xA;Try&#xA;    Dim pList = Diagnostics.Process.GetProcessesByName(&quot;EXCEL&quot;)&#xA;    For Each p In pList&#xA;        p.Kill()&#xA;    Next&#xA;Catch&#xA;End Try" DisplayName="Invoke Code - Hide Sheet" sap:VirtualizedContainerService.HintSize="575,197" sap2010:WorkflowViewState.IdRef="InvokeCode_2">
+      <ui:InvokeCode.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_ExcelPath">[in_Config("OutputFilePath").ToString.Trim]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_SheetToHide">[in_Config("OutputFileSheet").ToString.Trim]</InArgument>
+      </ui:InvokeCode.Arguments>
+    </ui:InvokeCode>
+    <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim excelApp As New Microsoft.Office.Interop.Excel.Application()&#xA;excelApp.Visible = False&#xA;excelApp.DisplayAlerts = False  ' Desactiva diálogos&#xA;excelApp.ScreenUpdating = False  ' Mejora velocidad&#xA;&#xA;Dim workbook As Microsoft.Office.Interop.Excel.Workbook = excelApp.Workbooks.Open(in_excelPath)&#xA;Dim worksheet As Microsoft.Office.Interop.Excel.Worksheet = CType(workbook.Sheets(&quot;Sheet1&quot;), Microsoft.Office.Interop.Excel.Worksheet)&#xA;&#xA;For row As Integer = 2 To worksheet.UsedRange.Rows.Count&#xA;    Try&#xA;        Dim cellF = worksheet.Range(&quot;E&quot; &amp; row.ToString()).Value&#xA;        &#xA;        If cellF IsNot Nothing AndAlso cellF.ToString().Contains(&quot;New tax returns received flag&quot;) Then&#xA;            worksheet.Range(&quot;A&quot; &amp; row.ToString()).Interior.Color = RGB(218, 233, 248)&#xA;            worksheet.Range(&quot;E&quot; &amp; row.ToString()).Value = &quot;&quot;&#xA;        End If&#xA;    Catch ex As Exception&#xA;    End Try&#xA;Next&#xA;&#xA;workbook.Save()&#xA;workbook.Close(False)&#xA;excelApp.ScreenUpdating = True&#xA;excelApp.Quit()&#xA;&#xA;' Liberar memoria completamente&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(worksheet)&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(workbook)&#xA;System.Runtime.InteropServices.Marshal.ReleaseComObject(excelApp)&#xA;GC.Collect()&#xA;GC.WaitForPendingFinalizers()&#xA;&#xA;' Killprocess como fallback (por si Excel sigue abierto)&#xA;Try&#xA;    Dim pList = Diagnostics.Process.GetProcessesByName(&quot;EXCEL&quot;)&#xA;    For Each p In pList&#xA;        p.Kill()&#xA;    Next&#xA;Catch&#xA;End Try" DisplayName="Invoke Code - Mark new clients" sap:VirtualizedContainerService.HintSize="575,197" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+      <ui:InvokeCode.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_excelPath">[in_Config("OutputFilePath").ToString.Trim]</InArgument>
+      </ui:InvokeCode.Arguments>
+    </ui:InvokeCode>
+    <Assign sap:VirtualizedContainerService.HintSize="575,114" sap2010:WorkflowViewState.IdRef="Assign_1">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[out_FinalRowsCount]</OutArgument>
       </Assign.To>
@@ -478,6 +511,6 @@ ToList()]</InArgument>
         <InArgument x:TypeArguments="x:String">[dt_FinalOutputData.RowCount.ToString]</InArgument>
       </Assign.Value>
     </Assign>
-    <ui:Comment DisplayName="Comment (placeholder)" sap:VirtualizedContainerService.HintSize="575,79" sap2010:WorkflowViewState.IdRef="Comment_1" Text="//  Invoke steps of the process" />
+    <ui:Comment DisplayName="Comment (placeholder)" sap:VirtualizedContainerService.HintSize="575,80" sap2010:WorkflowViewState.IdRef="Comment_1" Text="//  Invoke steps of the process" />
   </Sequence>
 </Activity>
