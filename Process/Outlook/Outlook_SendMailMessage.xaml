@@ -136,16 +136,16 @@
       <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Outlook_SendMailMessage" sap:VirtualizedContainerService.HintSize="986,803.04" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Outlook_SendMailMessage" sap:VirtualizedContainerService.HintSize="1556,1679" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:LogMessage DisplayName="Log Message -  Start send mail" sap:VirtualizedContainerService.HintSize="496,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Starting process to send email to &quot; + in_ToEmail.Trim]" />
-    <Switch x:TypeArguments="x:String" DisplayName="Switch - Importance Level" Expression="[in_ImportanceLevel.Trim.ToUpper]" sap:VirtualizedContainerService.HintSize="496,297" sap2010:WorkflowViewState.IdRef="Switch`1_1">
+    <ui:LogMessage DisplayName="Log Message -  Start send mail" sap:VirtualizedContainerService.HintSize="528,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Starting process to send email to &quot; + in_ToEmail.Trim]" />
+    <Switch x:TypeArguments="x:String" DisplayName="Switch - Importance Level" Expression="[in_ImportanceLevel.Trim.ToUpper]" sap:VirtualizedContainerService.HintSize="528,1319" sap2010:WorkflowViewState.IdRef="Switch`1_1">
       <Switch.Default>
-        <TryCatch DisplayName="Try Catch - Send Final Report" sap:VirtualizedContainerService.HintSize="438,376" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+        <TryCatch DisplayName="Try Catch - Send Final Report" sap:VirtualizedContainerService.HintSize="458,25" sap2010:WorkflowViewState.IdRef="TryCatch_4">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -153,7 +153,7 @@
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
           <TryCatch.Try>
-            <uma:Office365ApplicationScope ApplicationId="{x:Null}" ApplicationSecret="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" CertificateAsBase64="{x:Null}" CertificatePassword="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" Folder="{x:Null}" ImpersonatedUserEmailAddress="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" Password="{x:Null}" SecureApplicationSecret="{x:Null}" SecurePassword="{x:Null}" TenantId="{x:Null}" Timeout="{x:Null}" Username="{x:Null}" Account="Please select an account." AuthenticationType="InteractiveToken" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Microsoft 365 Scope" EmailAddress="Valenta@altfest.com" Environment="Global" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="Office365ApplicationScope_1" OAuthApplication="UiPath" RuntimeItemInputMode="Browse" UseConnectionService="False">
+            <uma:Office365ApplicationScope ApplicationId="{x:Null}" ApplicationSecret="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" CertificateAsBase64="{x:Null}" CertificatePassword="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" Folder="{x:Null}" ImpersonatedUserEmailAddress="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" Password="{x:Null}" SecureApplicationSecret="{x:Null}" SecurePassword="{x:Null}" TenantId="{x:Null}" Timeout="{x:Null}" Username="{x:Null}" Account="Valenta@altfest.com" AuthenticationType="InteractiveToken" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Microsoft 365 Scope" EmailAddress="Valenta@altfest.com" Environment="Global" sap:VirtualizedContainerService.HintSize="450,741" sap2010:WorkflowViewState.IdRef="Office365ApplicationScope_1" OAuthApplication="UiPath" RuntimeItemInputMode="Browse" UseConnectionService="False">
               <uma:Office365ApplicationScope.AuthenticationScopes>
                 <scg:List x:TypeArguments="InArgument(x:String)" Capacity="3">
                   <InArgument x:TypeArguments="x:String">Mail.ReadWrite</InArgument>
@@ -172,7 +172,7 @@
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" MailboxBackup="{x:Reference __ReferenceID5}" ReplyTo="{x:Null}" SensitivityLabelId="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Builder" AuthScopesInvalid="False" Body="[in_Body]" Cc="[Split(in_CCEmail, &quot;;&quot;)]" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="382,463" sap2010:WorkflowViewState.IdRef="SendMailConnections_1" Importance="Normal" InputType="HTML" IsDeliveryReceiptRequested="False" IsReadReceiptRequested="False" SaveAsDraft="False" Subject="[in_Subject]" To="[New List(Of String)(in_ToEmail.Split(&quot;;&quot;c))]" UseConnectionService="False" UseSharedMailbox="False">
+                    <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" MailboxBackup="{x:Reference __ReferenceID7}" ReplyTo="{x:Null}" SensitivityLabelId="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Builder" AuthScopesInvalid="False" Body="[in_Body]" Cc="[Split(in_CCEmail, &quot;;&quot;)]" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="382,463" sap2010:WorkflowViewState.IdRef="SendMailConnections_1" Importance="Normal" InputType="HTML" IsDeliveryReceiptRequested="False" IsReadReceiptRequested="False" SaveAsDraft="False" Subject="[in_Subject]" To="[New List(Of String)(in_ToEmail.Split(&quot;;&quot;c))]" UseConnectionService="False" UseSharedMailbox="False">
                       <umam:SendMailConnections.AttachmentList>
                         <scg:List x:TypeArguments="InArgument(upr:IResource)" Capacity="4">
                           <InArgument x:TypeArguments="upr:IResource">[LocalResource.FromPath(in_AttachFile)]</InArgument>
@@ -200,12 +200,12 @@
                         </usau:BackupSlot>
                       </umam:SendMailConnections.InputTypeBackup>
                       <umam:SendMailConnections.Mailbox>
-                        <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID4" />
+                        <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID6" />
                       </umam:SendMailConnections.Mailbox>
                       <umam:SendMailConnections.MailboxArg>
-                        <umamm:MailboxArgument SharedMailbox="{x:Reference __ReferenceID4}" UseSharedMailbox="False">
+                        <umamm:MailboxArgument SharedMailbox="{x:Reference __ReferenceID6}" UseSharedMailbox="False">
                           <umamm:MailboxArgument.Backup>
-                            <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID5" StoredValue="NoMailbox">
+                            <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID7" StoredValue="NoMailbox">
                               <usau:BackupSlot.BackupValues>
                                 <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
                               </usau:BackupSlot.BackupValues>
@@ -226,14 +226,14 @@
               </uma:Office365ApplicationScope.RuntimeItemFullPathBackup>
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </uma:Office365ApplicationScope>
           </TryCatch.Try>
           <TryCatch.Catches>
-            <Catch x:TypeArguments="snm:SmtpException" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_16">
+            <Catch x:TypeArguments="snm:SmtpException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_16">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -244,10 +244,10 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="snm:SmtpException" Name="exception" />
                 </ActivityAction.Argument>
-                <Throw DisplayName="Throw Smtp Exeption" Exception="[New Exception(&quot;SMTP configuration error. Please check the server settings and credentials. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_16" />
+                <Throw DisplayName="Throw Smtp Exeption" Exception="[New Exception(&quot;SMTP configuration error. Please check the server settings and credentials. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_16" />
               </ActivityAction>
             </Catch>
-            <Catch x:TypeArguments="s:UnauthorizedAccessException" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_17">
+            <Catch x:TypeArguments="s:UnauthorizedAccessException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_17">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -258,10 +258,10 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="s:UnauthorizedAccessException" Name="exception" />
                 </ActivityAction.Argument>
-                <Throw DisplayName="Throw - UnauthorizedAccessException" Exception="[New exception(&quot;Insufficient permissions to send the email. Please check user access rights.&quot;)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_17" />
+                <Throw DisplayName="Throw - UnauthorizedAccessException" Exception="[New exception(&quot;Insufficient permissions to send the email. Please check user access rights.&quot;)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_17" />
               </ActivityAction>
             </Catch>
-            <Catch x:TypeArguments="s:ArgumentNullException" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_18">
+            <Catch x:TypeArguments="s:ArgumentNullException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_18">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -272,10 +272,10 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="s:ArgumentNullException" Name="exception" />
                 </ActivityAction.Argument>
-                <Throw DisplayName="Throw - ArgumentNullException" Exception="[New exception(&quot;Missing required arguments, such as recipient address or subject. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_18" />
+                <Throw DisplayName="Throw - ArgumentNullException" Exception="[New exception(&quot;Missing required arguments, such as recipient address or subject. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_18" />
               </ActivityAction>
             </Catch>
-            <Catch x:TypeArguments="s:InvalidOperationException" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_19">
+            <Catch x:TypeArguments="s:InvalidOperationException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_19">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -286,10 +286,10 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="s:InvalidOperationException" Name="exception" />
                 </ActivityAction.Argument>
-                <Throw DisplayName="Throw - InvalidOperationException" Exception="[New exception(&quot;Invalid operation. Please check if Outlook is properly connected and running. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_19" />
+                <Throw DisplayName="Throw - InvalidOperationException" Exception="[New exception(&quot;Invalid operation. Please check if Outlook is properly connected and running. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_19" />
               </ActivityAction>
             </Catch>
-            <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_20">
+            <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_20">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -300,16 +300,16 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
                 </ActivityAction.Argument>
-                <Throw DisplayName="Throw - SystemExeption" Exception="[New exception(&quot;An unknown error occurred while sending the email. Please check the details. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_20" />
+                <Throw DisplayName="Throw - SystemExeption" Exception="[New exception(&quot;An unknown error occurred while sending the email. Please check the details. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_20" />
               </ActivityAction>
             </Catch>
           </TryCatch.Catches>
         </TryCatch>
       </Switch.Default>
-      <TryCatch x:Key="HIGH" DisplayName="Try Catch - Send High email" sap:VirtualizedContainerService.HintSize="456,25" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+      <TryCatch x:Key="HIGH" DisplayName="Try Catch - Send High email" sap:VirtualizedContainerService.HintSize="488,1057" sap2010:WorkflowViewState.IdRef="TryCatch_2">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             <x:Boolean x:Key="IsPinned">False</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
@@ -399,7 +399,7 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="snm:SmtpException" Name="exception" />
               </ActivityAction.Argument>
-              <Throw DisplayName="Throw Smtp Exeption" Exception="[New Exception(&quot;SMTP configuration error. Please check the server settings and credentials. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_6" />
+              <Throw DisplayName="Throw Smtp Exeption" Exception="[New Exception(&quot;SMTP configuration error. Please check the server settings and credentials. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_6" />
             </ActivityAction>
           </Catch>
           <Catch x:TypeArguments="s:UnauthorizedAccessException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_7">
@@ -413,7 +413,7 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="s:UnauthorizedAccessException" Name="exception" />
               </ActivityAction.Argument>
-              <Throw DisplayName="Throw - UnauthorizedAccessException" Exception="[New exception(&quot;Insufficient permissions to send the email. Please check user access rights.&quot;)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_7" />
+              <Throw DisplayName="Throw - UnauthorizedAccessException" Exception="[New exception(&quot;Insufficient permissions to send the email. Please check user access rights.&quot;)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_7" />
             </ActivityAction>
           </Catch>
           <Catch x:TypeArguments="s:ArgumentNullException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_8">
@@ -427,7 +427,7 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="s:ArgumentNullException" Name="exception" />
               </ActivityAction.Argument>
-              <Throw DisplayName="Throw - ArgumentNullException" Exception="[New exception(&quot;Missing required arguments, such as recipient address or subject. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_8" />
+              <Throw DisplayName="Throw - ArgumentNullException" Exception="[New exception(&quot;Missing required arguments, such as recipient address or subject. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_8" />
             </ActivityAction>
           </Catch>
           <Catch x:TypeArguments="s:InvalidOperationException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_9">
@@ -441,7 +441,7 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="s:InvalidOperationException" Name="exception" />
               </ActivityAction.Argument>
-              <Throw DisplayName="Throw - InvalidOperationException" Exception="[New exception(&quot;Invalid operation. Please check if Outlook is properly connected and running. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="334,90" sap2010:WorkflowViewState.IdRef="Throw_9" />
+              <Throw DisplayName="Throw - InvalidOperationException" Exception="[New exception(&quot;Invalid operation. Please check if Outlook is properly connected and running. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_9" />
             </ActivityAction>
           </Catch>
           <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_10">
@@ -468,7 +468,7 @@
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
         <TryCatch.Try>
-          <uma:Office365ApplicationScope ApplicationId="{x:Null}" ApplicationSecret="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" CertificateAsBase64="{x:Null}" CertificatePassword="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" Folder="{x:Null}" ImpersonatedUserEmailAddress="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" Password="{x:Null}" SecureApplicationSecret="{x:Null}" SecurePassword="{x:Null}" TenantId="{x:Null}" Timeout="{x:Null}" Username="{x:Null}" Account="Please select an account." AuthenticationType="InteractiveToken" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Microsoft 365 Scope" EmailAddress="Valenta@altfest.com" Environment="Global" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="Office365ApplicationScope_3" OAuthApplication="UiPath" RuntimeItemInputMode="Browse" UseConnectionService="False">
+          <uma:Office365ApplicationScope ApplicationId="{x:Null}" ApplicationSecret="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" CertificateAsBase64="{x:Null}" CertificatePassword="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" Folder="{x:Null}" ImpersonatedUserEmailAddress="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" Password="{x:Null}" SecureApplicationSecret="{x:Null}" SecurePassword="{x:Null}" TenantId="{x:Null}" Timeout="{x:Null}" Username="{x:Null}" Account="Valenta@altfest.com" AuthenticationType="InteractiveToken" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Microsoft 365 Scope" EmailAddress="Valenta@altfest.com" Environment="Global" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="Office365ApplicationScope_3" OAuthApplication="UiPath" RuntimeItemInputMode="Browse" UseConnectionService="False">
             <uma:Office365ApplicationScope.AuthenticationScopes>
               <scg:List x:TypeArguments="InArgument(x:String)" Capacity="3">
                 <InArgument x:TypeArguments="x:String">Mail.ReadWrite</InArgument>
@@ -620,7 +620,165 @@
           </Catch>
         </TryCatch.Catches>
       </TryCatch>
+      <TryCatch x:Key="STATUS" DisplayName="Try Catch - Send Final Report" sap:VirtualizedContainerService.HintSize="488,1057" sap2010:WorkflowViewState.IdRef="TryCatch_5">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <TryCatch.Try>
+          <uma:Office365ApplicationScope ApplicationId="{x:Null}" ApplicationSecret="{x:Null}" BrowserItemFriendlyName="{x:Null}" BrowserItemFullPath="{x:Null}" BrowserItemId="{x:Null}" BrowserParentItemId="{x:Null}" BrowserRuntimeItemFriendlyName="{x:Null}" BrowserRuntimeItemFullPath="{x:Null}" BrowserRuntimeItemId="{x:Null}" BrowserRuntimeParentItemId="{x:Null}" CertificateAsBase64="{x:Null}" CertificatePassword="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Connector="{x:Null}" ContinueOnError="{x:Null}" Folder="{x:Null}" ImpersonatedUserEmailAddress="{x:Null}" ManualRuntimeItemFullPath="{x:Null}" Password="{x:Null}" SecureApplicationSecret="{x:Null}" SecurePassword="{x:Null}" TenantId="{x:Null}" Timeout="{x:Null}" Username="{x:Null}" Account="Valenta@altfest.com" AuthenticationType="InteractiveToken" ConfigLocation="PropertiesPanel" DataStoreLocation="DISK" DisplayName="Microsoft 365 Scope" EmailAddress="Valenta@altfest.com" Environment="Global" sap:VirtualizedContainerService.HintSize="450,741" sap2010:WorkflowViewState.IdRef="Office365ApplicationScope_4" OAuthApplication="UiPath" RuntimeItemInputMode="Browse" UseConnectionService="False">
+            <uma:Office365ApplicationScope.AuthenticationScopes>
+              <scg:List x:TypeArguments="InArgument(x:String)" Capacity="3">
+                <InArgument x:TypeArguments="x:String">Mail.ReadWrite</InArgument>
+                <InArgument x:TypeArguments="x:String">Mail.Send</InArgument>
+                <InArgument x:TypeArguments="x:String">User.Read</InArgument>
+              </scg:List>
+            </uma:Office365ApplicationScope.AuthenticationScopes>
+            <uma:Office365ApplicationScope.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="ParentScope" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,523" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <umam:SendMailConnections ArgumentAttachmentPaths="{x:Null}" AttachmentPaths="{x:Null}" Attachments="{x:Null}" Bcc="{x:Null}" ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" MailboxBackup="{x:Reference __ReferenceID5}" ReplyTo="{x:Null}" SensitivityLabelId="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="Builder" AuthScopesInvalid="False" Body="[in_Body]" Cc="[Split(in_CCEmail, &quot;;&quot;)]" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="382,463" sap2010:WorkflowViewState.IdRef="SendMailConnections_4" Importance="Normal" InputType="HTML" IsDeliveryReceiptRequested="False" IsReadReceiptRequested="False" SaveAsDraft="False" Subject="[in_Subject]" To="[New List(Of String)(in_ToEmail.Split(&quot;;&quot;c))]" UseConnectionService="False" UseSharedMailbox="False">
+                    <umam:SendMailConnections.AttachmentList>
+                      <scg:List x:TypeArguments="InArgument(upr:IResource)" Capacity="0" />
+                    </umam:SendMailConnections.AttachmentList>
+                    <umam:SendMailConnections.AttachmentsBackup>
+                      <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Builder">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:List x:TypeArguments="x:Object" x:Key="Existing" Capacity="1">
+                            <x:Null />
+                          </scg:List>
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </umam:SendMailConnections.AttachmentsBackup>
+                    <umam:SendMailConnections.InputTypeBackup>
+                      <usau:BackupSlot x:TypeArguments="umame:BodyInputType" StoredValue="HTML">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:List x:TypeArguments="x:Object" x:Key="HTML" Capacity="1">
+                            <InArgument x:TypeArguments="x:String">[string.Format("&lt;P&gt;&lt;SPAN&gt;Hi team&lt;/SPAN&gt;&lt;/P&gt;")]</InArgument>
+                          </scg:List>
+                          <scg:List x:TypeArguments="x:Object" x:Key="TEXT" Capacity="1">
+                            <InArgument x:TypeArguments="x:String">[This is a test send mail message using API connection"]</InArgument>
+                          </scg:List>
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </umam:SendMailConnections.InputTypeBackup>
+                    <umam:SendMailConnections.Mailbox>
+                      <InArgument x:TypeArguments="x:String" x:Name="__ReferenceID4" />
+                    </umam:SendMailConnections.Mailbox>
+                    <umam:SendMailConnections.MailboxArg>
+                      <umamm:MailboxArgument SharedMailbox="{x:Reference __ReferenceID4}" UseSharedMailbox="False">
+                        <umamm:MailboxArgument.Backup>
+                          <usau:BackupSlot x:TypeArguments="umame:MailboxSelectionMode" x:Name="__ReferenceID5" StoredValue="NoMailbox">
+                            <usau:BackupSlot.BackupValues>
+                              <scg:Dictionary x:TypeArguments="umame:MailboxSelectionMode, scg:List(x:Object)" />
+                            </usau:BackupSlot.BackupValues>
+                          </usau:BackupSlot>
+                        </umamm:MailboxArgument.Backup>
+                      </umamm:MailboxArgument>
+                    </umam:SendMailConnections.MailboxArg>
+                  </umam:SendMailConnections>
+                </Sequence>
+              </ActivityAction>
+            </uma:Office365ApplicationScope.Body>
+            <uma:Office365ApplicationScope.RuntimeItemFullPathBackup>
+              <usau:BackupSlot x:TypeArguments="umafe:EDriveItemMode" StoredValue="{x:Null}">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="umafe:EDriveItemMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </uma:Office365ApplicationScope.RuntimeItemFullPathBackup>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uma:Office365ApplicationScope>
+        </TryCatch.Try>
+        <TryCatch.Catches>
+          <Catch x:TypeArguments="snm:SmtpException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_21">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ActivityAction x:TypeArguments="snm:SmtpException">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="snm:SmtpException" Name="exception" />
+              </ActivityAction.Argument>
+              <Throw DisplayName="Throw Smtp Exeption" Exception="[New Exception(&quot;SMTP configuration error. Please check the server settings and credentials. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_21" />
+            </ActivityAction>
+          </Catch>
+          <Catch x:TypeArguments="s:UnauthorizedAccessException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_22">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ActivityAction x:TypeArguments="s:UnauthorizedAccessException">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="s:UnauthorizedAccessException" Name="exception" />
+              </ActivityAction.Argument>
+              <Throw DisplayName="Throw - UnauthorizedAccessException" Exception="[New exception(&quot;Insufficient permissions to send the email. Please check user access rights.&quot;)]" sap:VirtualizedContainerService.HintSize="448,90" sap2010:WorkflowViewState.IdRef="Throw_22" />
+            </ActivityAction>
+          </Catch>
+          <Catch x:TypeArguments="s:ArgumentNullException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_23">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ActivityAction x:TypeArguments="s:ArgumentNullException">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="s:ArgumentNullException" Name="exception" />
+              </ActivityAction.Argument>
+              <Throw DisplayName="Throw - ArgumentNullException" Exception="[New exception(&quot;Missing required arguments, such as recipient address or subject. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_23" />
+            </ActivityAction>
+          </Catch>
+          <Catch x:TypeArguments="s:InvalidOperationException" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_24">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ActivityAction x:TypeArguments="s:InvalidOperationException">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="s:InvalidOperationException" Name="exception" />
+              </ActivityAction.Argument>
+              <Throw DisplayName="Throw - InvalidOperationException" Exception="[New exception(&quot;Invalid operation. Please check if Outlook is properly connected and running. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_24" />
+            </ActivityAction>
+          </Catch>
+          <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="454,22" sap2010:WorkflowViewState.IdRef="Catch`1_25">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ActivityAction x:TypeArguments="s:Exception">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+              </ActivityAction.Argument>
+              <Throw DisplayName="Throw - SystemExeption" Exception="[New exception(&quot;An unknown error occurred while sending the email. Please check the details. Message: &quot; + exception.Message.ToString)]" sap:VirtualizedContainerService.HintSize="398,90" sap2010:WorkflowViewState.IdRef="Throw_25" />
+            </ActivityAction>
+          </Catch>
+        </TryCatch.Catches>
+      </TryCatch>
     </Switch>
-    <ui:LogMessage DisplayName="Log Message - Finish send mail" sap:VirtualizedContainerService.HintSize="496,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="[UiPath.Core.Activities.LogLevel.Info]" Message="[&quot;Process to send email finished&quot;]" />
+    <ui:LogMessage DisplayName="Log Message - Finish send mail" sap:VirtualizedContainerService.HintSize="528,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="[UiPath.Core.Activities.LogLevel.Info]" Message="[&quot;Process to send email finished&quot;]" />
   </Sequence>
 </Activity>
